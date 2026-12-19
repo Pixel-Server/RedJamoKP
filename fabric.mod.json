@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "rejamus_kit_preview",
+	"version": "${version}",
+	"name": "Rejamus Kit Preview",
+	"description": "Save your inventory as named kits and see what is still missing: green/red slot overlay plus a missing-items list next to your inventory.",
+	"authors": [
+		"Rejamus"
+	],
+	"license": "MIT",
+	"icon": "assets/rejamus_kit_preview/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.rejamus.kitpreview.RejamusKitPreview"
+		]
+	},
+	"mixins": [
+		{
+			"config": "rejamus_kit_preview.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
